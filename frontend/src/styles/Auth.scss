@@ -1,0 +1,59 @@
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 130px);
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+
+  .auth-card {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+
+    :global(.ant-card-head) {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      border-radius: 12px 12px 0 0 !important;
+
+      :global(.ant-card-head-title) {
+        color: white;
+        font-weight: 700;
+      }
+    }
+
+    :global(.ant-form-item) {
+      margin-bottom: 20px;
+    }
+
+    :global(.ant-input),
+    :global(.ant-input-number),
+    :global(.ant-select-selector) {
+      border-radius: 6px !important;
+      height: 40px;
+    }
+
+    :global(.ant-btn-primary) {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+      border: none !important;
+      height: 40px;
+      font-weight: 600;
+    }
+
+    p {
+      text-align: center;
+      margin-top: 20px;
+      color: #666;
+
+      a {
+        color: #667eea;
+        font-weight: 600;
+        text-decoration: none;
+
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+}

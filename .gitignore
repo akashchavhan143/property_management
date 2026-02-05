@@ -1,0 +1,102 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# Maven
+target/
+.m2/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Gradle
+.gradle/
+gradle/
+build/
+.gradletasknamecache
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+.eclipse
+
+# OS
+.DS_Store
+Thumbs.db
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+/node_modules
+package-lock.json
+yarn.lock
+.npm
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Security
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+.env*
+!.env.example
+
+# IDE specific
+.idea/
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Uploads
+/uploads
+/uploads/*
+
+# Misc
+.cache/
+.parcel-cache
+dist/
+.vercel
+.env.*.local

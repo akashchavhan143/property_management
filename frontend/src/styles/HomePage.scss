@@ -1,0 +1,48 @@
+.home-page {
+  .hero-section {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 12px;
+    color: white;
+    text-align: center;
+    padding: 60px 40px !important;
+
+    h1 {
+      font-size: 48px;
+      font-weight: 700;
+      margin: 0;
+      color: white;
+
+      @media (max-width: 768px) {
+        font-size: 32px;
+      }
+    }
+
+    p {
+      font-size: 18px;
+      margin-top: 16px;
+      margin-bottom: 0;
+      color: rgba(255, 255, 255, 0.9);
+
+      @media (max-width: 768px) {
+        font-size: 14px;
+      }
+    }
+  }
+
+  .search-section {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+    :global(.ant-input),
+    :global(.ant-select-selector),
+    :global(.ant-btn) {
+      border-radius: 6px;
+      height: 40px;
+    }
+
+    :global(.ant-btn-primary) {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+      border: none !important;
+    }
+  }
+}
